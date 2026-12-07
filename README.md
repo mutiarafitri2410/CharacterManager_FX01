@@ -1,0 +1,1 @@
+# CharacterManager_FX01
